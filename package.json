@@ -1,0 +1,13 @@
+{
+  "name": "ai-lead-qualifier-n8n",
+  "version": "1.0.0",
+  "description": "n8n workflow that validates inbound leads, scores them with an LLM (with a rules fallback), stores them in Google Sheets and alerts on hot leads.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-workflow.js",
+    "test": "node --test test/*.test.js",
+    "mock": "node mock/llm-mock.js",
+    "test:integration": "bash scripts/run-integration.sh"
+  }
+}
